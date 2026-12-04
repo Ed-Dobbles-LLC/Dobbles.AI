@@ -97,12 +97,12 @@ const launchButtons: LaunchButton[] = [
 const baseClasses =
   "min-h-[80px] h-auto p-3 flex flex-col items-center justify-center gap-2 border-0 rounded-md transition-all duration-200 hover:scale-[1.02] [&_svg]:size-5";
 
-const coralClasses = "bg-[#DB5461] hover:bg-[#E26873] text-[#F7FBFE]";
-
+// Hoodie palette (see the theme-hoodie block in index.css).
+// Primary rows: navy = Dobbles.AI, green = Hoodie, slate = personal.
 const identityClasses: Record<Identity, string> = {
-  dobbles: coralClasses,
-  hoodie: "bg-[#3273DB] hover:bg-[#4A85E3] text-[#F7FBFE]",
-  personal: coralClasses,
+  dobbles: "bg-[#1C3563] hover:bg-[#274A85] text-white",
+  hoodie: "bg-[#00704A] hover:bg-[#008F5E] text-white",
+  personal: "bg-[#334155] hover:bg-[#475569] text-white",
 };
 
 const primaryRows: { identity: Identity; cols: string }[] = [
@@ -111,25 +111,24 @@ const primaryRows: { identity: Identity; cols: string }[] = [
   { identity: "personal", cols: "grid-cols-3" },
 ];
 
+const tileClasses = "text-[#334155] border border-[#D0D7DF] hover:border-[#008F5E]";
+
 const familyClasses: Record<Family, { button: string; icon: string }> = {
   google: {
-    button: "bg-[#225A8E] hover:bg-[#2A6BA8] text-[#F7FBFE]",
-    icon: "text-[#85E4FD]",
+    button: `bg-white hover:bg-[#F1F4F8] ${tileClasses}`,
+    icon: "text-[#1C3563]",
   },
   "ai-tech": {
-    button:
-      "bg-[#1D1D1D] text-[#F7FBFE] border border-[rgba(133,228,253,0.35)] hover:bg-[#252525] hover:border-[rgba(133,228,253,0.8)]",
-    icon: "text-[#85E4FD]",
+    button: `bg-white hover:bg-[#F1F4F8] ${tileClasses}`,
+    icon: "text-[#008F5E]",
   },
   work: {
-    button:
-      "bg-[#1D1D1D] text-[#F7FBFE] border border-[rgba(0,185,142,0.35)] hover:bg-[#252525] hover:border-[rgba(0,185,142,0.8)]",
-    icon: "text-[#00B98E]",
+    button: `bg-[#E9ECF0] hover:bg-[#DDE2E8] ${tileClasses}`,
+    icon: "text-[#475569]",
   },
   custom: {
-    button:
-      "bg-[#1D1D1D] text-[#F7FBFE] border border-[rgba(219,84,97,0.35)] hover:bg-[#252525] hover:border-[rgba(219,84,97,0.8)]",
-    icon: "text-[#DB5461]",
+    button: `bg-[#EAF1FA] hover:bg-[#DCE7F6] ${tileClasses}`,
+    icon: "text-[#1C3563]",
   },
 };
 

@@ -14,9 +14,10 @@ Two apps in one repo, sharing components:
 
 **Private hub** — `/hub` (behind Supabase magic-link auth)
 - Widgets: LaunchButtons (quick-launch grid), MyTools (Railway app links), VocabBox (Supabase-backed, 364 words), RecipeCard (TheMealDB API), FactBox (uselessfacts API), HeadlinesBox (Hacker News via edge function)
-- **LaunchButtons** (`src/components/LaunchButtons.tsx`): Grid of icon buttons for Google apps, AI tools, and productivity apps. Each entry has `name`, `url`, `icon`, `tier`, plus `identity` (primary tier) or `family` (secondary tier). Primary tier renders one row per identity: Dobbles.AI (coral), Hoodie (blue, `ed@hoodieanalytics.com`), personal/general (coral). The three Claude buttons all open `claude.ai` — Claude has no per-account URL.
+- **LaunchButtons** (`src/components/LaunchButtons.tsx`): Grid of icon buttons for Google apps, AI tools, and productivity apps. Each entry has `name`, `url`, `icon`, `tier`, plus `identity` (primary tier) or `family` (secondary tier). Primary tier renders one row per identity: Dobbles.AI (navy), Hoodie (green, `ed@hoodieanalytics.com`), personal/general (slate). The three Claude buttons all open `claude.ai` — Claude has no per-account URL.
 - **MyTools** (`src/components/MyTools.tsx`): Card list of tools the user has built (Job Hunt, AR Intel, Menu Intelligence, AI CPO, Org Chart). Each entry has `name`, `description`, `url`, `icon`, `status`. When the user asks to add a new tool/app, add it here. Note: `status` is a hard-coded literal, not a live reachability check — a tile can read LIVE while its target returns 404. Verify the URL before setting it.
 - All widget components use semantic tokens (`bg-primary`, `bg-accent`, `bg-secondary`, `text-primary`, `text-accent`)
+- **Hub theme:** the hub wears the Hoodie Analytics palette (light: white cards, slate text, green `#008F5E`/`#00704A`, navy `#1C3563`). `Hub.tsx` adds `theme-hoodie` to `<html>` while `/hub` is mounted; the `html.theme-hoodie` block at the end of `src/index.css` remaps the semantic tokens. Public pages and `/mip` stay on the dark Dobbles.AI system. Colours only — type is still Montserrat.
 
 ## Current Deployment
 
