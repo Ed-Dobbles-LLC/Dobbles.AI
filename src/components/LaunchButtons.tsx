@@ -24,10 +24,16 @@ import {
   Linkedin,
   DollarSign,
   BarChart3,
+  Slack,
+  Globe,
+  Martini,
 } from "lucide-react";
 
 type Tier = "primary" | "secondary";
 type Family = "google" | "ai-tech" | "work" | "custom";
+// Primary tier only: which account the button opens. One row and one colour per identity,
+// so a Hoodie button is never mistaken for its Dobbles.AI twin.
+type Identity = "dobbles" | "hoodie" | "personal";
 
 interface LaunchButton {
   name: string;
@@ -35,16 +41,30 @@ interface LaunchButton {
   icon: React.ReactNode;
   tier: Tier;
   family?: Family;
+  identity?: Identity;
 }
 
 const launchButtons: LaunchButton[] = [
-  // Zone A — Primary
-  { name: "Gmail",            url: "https://mail.google.com/a/dobbles.ai",                                                                                                                                                                                                                                                                                                                                                                          icon: <Mail size={20} />,           tier: "primary" },
-  { name: "Google Calendar",  url: "https://calendar.google.com/a/dobbles.ai",                                                                                                                                                                                                                                                                                                                                                                      icon: <Calendar size={20} />,       tier: "primary" },
-  { name: "Google Drive",     url: "https://drive.google.com/a/dobbles.ai",                                                                                                                                                                                                                                                                                                                                                                         icon: <HardDrive size={20} />,      tier: "primary" },
-  { name: "Claude",           url: "https://claude.ai",                                                                                                                                                                                                                                                                                                                                                                                             icon: <Bot size={20} />,            tier: "primary" },
-  { name: "ChatGPT",          url: "https://chat.openai.com",                                                                                                                                                                                                                                                                                                                                                                                       icon: <MessageSquare size={20} />,  tier: "primary" },
-  { name: "LinkedIn",         url: "https://www.linkedin.com/in/ed-dobbles/",                                                                                                                                                                                                                                                                                                                                                                       icon: <Linkedin size={20} />,       tier: "primary" },
+  // Zone A row 1 — Dobbles.AI (ed@dobbles.ai)
+  { name: "Gmail",              url: "https://mail.google.com/a/dobbles.ai",              icon: <Mail size={20} />,             tier: "primary", identity: "dobbles" },
+  { name: "Google Calendar",    url: "https://calendar.google.com/a/dobbles.ai",          icon: <Calendar size={20} />,         tier: "primary", identity: "dobbles" },
+  { name: "Google Drive",       url: "https://drive.google.com/a/dobbles.ai",             icon: <HardDrive size={20} />,        tier: "primary", identity: "dobbles" },
+  { name: "Claude Team Dobbles",url: "https://claude.ai",                                 icon: <Bot size={20} />,              tier: "primary", identity: "dobbles" },
+  { name: "Win the Menu",       url: "https://winthemenu.ai",                             icon: <Martini size={20} />,          tier: "primary", identity: "dobbles" },
+
+  // Zone A row 2 — Hoodie (ed@hoodieanalytics.com; Google Workspace, same /a/<domain> routing as row 1)
+  { name: "Hoodie Email",       url: "https://mail.google.com/a/hoodieanalytics.com",     icon: <Mail size={20} />,             tier: "primary", identity: "hoodie" },
+  { name: "Hoodie Calendar",    url: "https://calendar.google.com/a/hoodieanalytics.com", icon: <Calendar size={20} />,         tier: "primary", identity: "hoodie" },
+  { name: "Hoodie Slack",       url: "https://hoodieanalytics.slack.com",                 icon: <Slack size={20} />,            tier: "primary", identity: "hoodie" },
+  { name: "Claude Hoodie",      url: "https://claude.ai",                                 icon: <Bot size={20} />,              tier: "primary", identity: "hoodie" },
+  { name: "Hoodie Website",     url: "https://hoodieanalytics.com",                       icon: <Globe size={20} />,            tier: "primary", identity: "hoodie" },
+
+  // Zone A row 3 — Personal / general
+  // NOTE: all three Claude buttons point at claude.ai. Claude has no per-account URL; the account
+  // is whichever one the browser is signed into (switch via the account menu, bottom-left).
+  { name: "Claude Ultra",       url: "https://claude.ai",                                 icon: <Bot size={20} />,              tier: "primary", identity: "personal" },
+  { name: "ChatGPT",            url: "https://chat.openai.com",                           icon: <MessageSquare size={20} />,    tier: "primary", identity: "personal" },
+  { name: "LinkedIn",           url: "https://www.linkedin.com/in/ed-dobbles/",           icon: <Linkedin size={20} />,         tier: "primary", identity: "personal" },
 
   // Zone B Family 1 — Google Workspace
   { name: "Google Chat",          url: "https://chat.google.com/u/?authuser=ed@dobbles.ai",                                                                                                                                                                                                                                                                                                                                                          icon: <MessageCircle size={20} />,    tier: "secondary", family: "google" },
@@ -75,8 +95,19 @@ const launchButtons: LaunchButton[] = [
 const baseClasses =
   "min-h-[80px] h-auto p-3 flex flex-col items-center justify-center gap-2 border-0 rounded-md transition-all duration-200 hover:scale-[1.02] [&_svg]:size-5";
 
-const primaryClasses =
-  "bg-[#DB5461] hover:bg-[#E26873] text-[#F7FBFE]";
+const coralClasses = "bg-[#DB5461] hover:bg-[#E26873] text-[#F7FBFE]";
+
+const identityClasses: Record<Identity, string> = {
+  dobbles: coralClasses,
+  hoodie: "bg-[#3273DB] hover:bg-[#4A85E3] text-[#F7FBFE]",
+  personal: coralClasses,
+};
+
+const primaryRows: { identity: Identity; cols: string }[] = [
+  { identity: "dobbles", cols: "grid-cols-5" },
+  { identity: "hoodie", cols: "grid-cols-5" },
+  { identity: "personal", cols: "grid-cols-3" },
+];
 
 const familyClasses: Record<Family, { button: string; icon: string }> = {
   google: {
@@ -106,7 +137,7 @@ const labelClasses =
 const renderButton = (button: LaunchButton) => {
   const tone =
     button.tier === "primary"
-      ? { button: primaryClasses, icon: "" }
+      ? { button: identityClasses[button.identity ?? "dobbles"], icon: "" }
       : familyClasses[button.family ?? "google"];
 
   return (
@@ -114,6 +145,7 @@ const renderButton = (button: LaunchButton) => {
       key={button.name}
       data-tier={button.tier}
       data-family={button.family ?? ""}
+      data-identity={button.identity ?? ""}
       variant="default"
       className={`${baseClasses} ${tone.button}`}
       onClick={() => window.open(button.url, "_blank")}
@@ -132,9 +164,14 @@ export const LaunchButtons = () => {
     <Card className="p-6 shadow-soft border-border/50">
       <h2 className="text-2xl font-semibold mb-6 text-foreground">Quick Launch</h2>
 
-      <div className="grid grid-cols-6 gap-3 mb-4">
-        {primary.map(renderButton)}
-      </div>
+      {primaryRows.map((row, i) => (
+        <div
+          key={row.identity}
+          className={`grid ${row.cols} gap-3 ${i === primaryRows.length - 1 ? "mb-4" : "mb-3"}`}
+        >
+          {primary.filter((b) => b.identity === row.identity).map(renderButton)}
+        </div>
+      ))}
 
       <div className="grid grid-cols-4 gap-3">
         {secondary.map(renderButton)}
