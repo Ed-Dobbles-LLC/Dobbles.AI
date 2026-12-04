@@ -177,3 +177,68 @@
 .bg-gradient-hub-hero {
   background: linear-gradient(135deg, #0D0D0D, #1D1D1D);
 }
+
+/*
+ * Hub theme — Hoodie Analytics palette (scoped to the private hub).
+ * Hub.tsx adds `theme-hoodie` to <html> while /hub is mounted and removes it on unmount,
+ * so the public Dobbles.AI pages and /mip keep the dark brand system above.
+ * Palette read from hoodieanalytics.com's Elementor kit (post-4836.css) on 2026-12-04:
+ *   green   #008F5E (accent)    deep green #00704A (text and fills that need AA contrast)
+ *   navy    #1C3563 (logo lockup)
+ *   slate   #334155 (primary)   #475569 (secondary)   #6A7687 (quiet text)
+ *   ink     #0D141E
+ *   mist    #D0D7DF (borders)   #E9ECF0 / #F1F4F8 (surfaces)   white (cards)
+ * Colours only: type stays Montserrat.
+ */
+@layer base {
+  html.theme-hoodie {
+    color-scheme: light;
+
+    --background: 214 33% 96%;          /* #F1F4F8 */
+    --foreground: 215 25% 27%;          /* #334155 */
+
+    --card: 0 0% 100%;
+    --card-foreground: 215 25% 27%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 215 25% 27%;
+
+    --primary: 160 100% 22%;            /* #00704A */
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 219 56% 25%;           /* #1C3563 */
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 214 19% 93%;               /* #E9ECF0 */
+    --muted-foreground: 215 12% 47%;    /* #6A7687 */
+
+    --accent: 219 56% 25%;              /* #1C3563 */
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 72% 45%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 212 19% 85%;              /* #D0D7DF */
+    --input: 212 19% 85%;
+    --ring: 159 100% 28%;               /* #008F5E */
+  }
+
+  html.theme-hoodie body {
+    background-color: #F1F4F8;
+    color: #334155;
+  }
+
+  /* :where() keeps these at the specificity of the global rules they replace,
+     so Tailwind utilities (border-border/50, text-foreground, ...) still win. */
+  :where(html.theme-hoodie) * { border-color: #D0D7DF; }
+  :where(html.theme-hoodie) a { color: #00704A; }
+
+  html.theme-hoodie ::selection { background: #008F5E; color: #FFFFFF; }
+  html.theme-hoodie ::-webkit-scrollbar-track { background: #F1F4F8; }
+  html.theme-hoodie ::-webkit-scrollbar-thumb { background: #C3CCD6; }
+}
+
+html.theme-hoodie .text-muted-foreground { color: #6A7687 !important; }
+html.theme-hoodie .bg-gradient-subtle { background: #F1F4F8; }
+html.theme-hoodie .shadow-soft     { box-shadow: 0 1px 2px rgba(13,20,30,0.06), 0 2px 8px -2px rgba(13,20,30,0.10); }
+html.theme-hoodie .shadow-medium   { box-shadow: 0 2px 4px rgba(13,20,30,0.06), 0 6px 16px -4px rgba(13,20,30,0.12); }
+html.theme-hoodie .shadow-elevated { box-shadow: 0 4px 8px rgba(13,20,30,0.06), 0 12px 32px -8px rgba(13,20,30,0.16); }
