@@ -53,9 +53,11 @@ const launchButtons: LaunchButton[] = [
   { name: "Win the Menu",       url: "https://winthemenu.ai",                             icon: <Martini size={20} />,          tier: "primary", identity: "dobbles" },
 
   // Zone A row 2 — Hoodie (ed@hoodieanalytics.com; Google Workspace, same /a/<domain> routing as row 1)
+  // Slack: the team workspace is "Unifyd" (unifyd.slack.com). hoodieanalytics.slack.com exists but has no
+  // account for ed@hoodieanalytics.com — do not point the button there.
   { name: "Hoodie Email",       url: "https://mail.google.com/a/hoodieanalytics.com",     icon: <Mail size={20} />,             tier: "primary", identity: "hoodie" },
   { name: "Hoodie Calendar",    url: "https://calendar.google.com/a/hoodieanalytics.com", icon: <Calendar size={20} />,         tier: "primary", identity: "hoodie" },
-  { name: "Hoodie Slack",       url: "https://hoodieanalytics.slack.com",                 icon: <Slack size={20} />,            tier: "primary", identity: "hoodie" },
+  { name: "Hoodie Slack",       url: "https://unifyd.slack.com",                          icon: <Slack size={20} />,            tier: "primary", identity: "hoodie" },
   { name: "Claude Hoodie",      url: "https://claude.ai",                                 icon: <Bot size={20} />,              tier: "primary", identity: "hoodie" },
   { name: "Hoodie Website",     url: "https://hoodieanalytics.com",                       icon: <Globe size={20} />,            tier: "primary", identity: "hoodie" },
 
