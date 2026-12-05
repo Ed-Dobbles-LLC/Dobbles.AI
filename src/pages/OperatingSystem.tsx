@@ -2,17 +2,17 @@ import { useEffect, useRef } from "react";
 import { SiteNav } from "@/components/site/SiteNav";
 
 const C = {
-  bg: "#0D0D0D",
-  card: "#1D1D1D",
-  text: "#F7FBFE",
-  muted: "rgba(247,251,254,0.65)",
-  dim: "rgba(247,251,254,0.55)",
-  red: "#DB5461",
-  teal: "#00B98E",
-  sky: "#85E4FD",
-  steel: "#225A8E",
-  border: "rgba(247,251,254,0.08)",
-  divider: "rgba(247,251,254,0.08)",
+  bg: "#F1F4F8",
+  card: "#FFFFFF",
+  text: "#334155",
+  muted: "#475569",
+  dim: "#596678",
+  red: "#00704A",
+  teal: "#1C3563",
+  sky: "#1C3563",
+  steel: "#274A85",
+  border: "#D0D7DF",
+  divider: "#D0D7DF",
 } as const;
 
 const font = "'Montserrat', 'Segoe UI', sans-serif";

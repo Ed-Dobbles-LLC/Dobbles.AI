@@ -3,126 +3,87 @@
 @tailwind utilities;
 
 /*
- * Dobbles.AI brand system — always dark.
- * Canonical values:
- *   bg       #0D0D0D
- *   card     #1D1D1D
- *   text     #F7FBFE
- *   muted    rgba(247,251,254,0.55)
- *   border   rgba(247,251,254,0.08)
- *   coral    #DB5461
- *   sky      #85E4FD
+ * Site palette — Hoodie Analytics colours, light scheme, site-wide (public pages, hub, MIP).
+ * Read from hoodieanalytics.com's Elementor kit (post-4836.css) on 2026-12-04.
+ *
+ *   page    #F1F4F8      card   #FFFFFF      line  #D0D7DF      well  #E9ECF0
+ *   text    #334155      soft   #475569      quiet #596678  (midpoint of Hoodie's #475569 and
+ *                                                            #6A7687; AA on both page and card)
+ *   green   #008F5E  accent, rules, rings
+ *           #00704A  green text, and fills that carry white text (white on #008F5E is only 4.1:1)
+ *           #50BB80  logo green; the accent to use on navy
+ *   navy    #1C3563  logo lockup; nav bar, hero bands      #274A85  hover / gradient partner
+ *   ink     #0D141E  dark blocks
+ *
+ * Colours only: type stays Montserrat. /mip/ops keeps its own self-contained console palette.
+ * The dark Dobbles.AI palette (navy/coral/cream) no longer drives this site; the legacy token
+ * names below (dobbles-red, eerie-black, ...) are kept only so existing classes still resolve.
  */
 
 @layer base {
   :root {
-    /* Page surface */
-    --background: 0 0% 5%;          /* #0D0D0D */
-    --foreground: 204 79% 98%;      /* #F7FBFE */
+    --background: 214 33% 96%;          /* #F1F4F8 */
+    --foreground: 215 25% 27%;          /* #334155 */
 
-    --card: 0 0% 11%;               /* #1D1D1D */
-    --card-foreground: 204 79% 98%;
+    --card: 0 0% 100%;
+    --card-foreground: 215 25% 27%;
 
-    --popover: 0 0% 11%;
-    --popover-foreground: 204 79% 98%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 215 25% 27%;
 
-    /* Primary = Coral Red (#DB5461) — CTAs, section labels, badges */
-    --primary: 354 64% 59%;
-    --primary-foreground: 204 79% 98%;
+    /* Primary = deep green — CTAs, section labels, badges */
+    --primary: 160 100% 22%;            /* #00704A */
+    --primary-foreground: 0 0% 100%;
 
-    /* Secondary = Navy (#060A57) */
-    --secondary: 237 90% 18%;
-    --secondary-foreground: 204 79% 98%;
+    /* Secondary = navy */
+    --secondary: 219 56% 25%;           /* #1C3563 */
+    --secondary-foreground: 0 0% 100%;
 
-    /* Muted = translucent foreground on the page bg */
-    --muted: 0 0% 11%;
-    --muted-foreground: 204 79% 98%;  /* used with opacity via .text-muted-foreground; keep hue identical to foreground */
+    --muted: 214 19% 93%;               /* #E9ECF0 */
+    --muted-foreground: 214 15% 41%;    /* #596678 */
 
-    /* Accent = Sky Blue (#85E4FD) — links, inline highlights */
-    --accent: 197 97% 76%;
-    --accent-foreground: 0 0% 5%;
+    /* Accent = navy — hover fills, inline highlights */
+    --accent: 219 56% 25%;              /* #1C3563 */
+    --accent-foreground: 0 0% 100%;
 
-    --destructive: 0 84% 60%;
-    --destructive-foreground: 204 79% 98%;
+    --destructive: 0 72% 45%;
+    --destructive-foreground: 0 0% 100%;
 
-    /* Hairline borders — dim on #0D0D0D. Spec canonical value is rgba(247,251,254,0.08);
-       we express it as an HSL that closely matches the rendered shade on the dark bg
-       so tailwind opacity modifiers (border-border/60 etc.) stay subtle. */
-    --border: 0 0% 15%;
-    --input: 0 0% 15%;
-    --ring: 354 64% 59%;
+    --border: 212 19% 85%;              /* #D0D7DF */
+    --input: 212 19% 85%;
+    --ring: 159 100% 28%;               /* #008F5E */
 
     --radius: 0.5rem;
 
-    /* Brand tokens */
-    --dobbles-red:   354 64% 59%;   /* #DB5461 */
-    --dobbles-navy:  237 90% 18%;   /* #060A57 */
-    --dobbles-blue:  209 63% 35%;   /* #225A8E */
-    --dobbles-sky:   197 97% 76%;   /* #85E4FD */
-    --eerie-black:   0 0% 5%;
-    --ghost-white:   204 79% 98%;
+    /* Legacy brand token names, remapped */
+    --dobbles-red:   160 100% 22%;      /* #00704A */
+    --dobbles-navy:  219 56% 25%;       /* #1C3563 */
+    --dobbles-blue:  218 55% 34%;       /* #274A85 */
+    --dobbles-sky:   219 56% 25%;       /* #1C3563 */
+    --eerie-black:   215 25% 27%;       /* #334155 */
+    --ghost-white:   0 0% 100%;
 
-    /* Sidebar — match main surface */
-    --sidebar-background: 0 0% 5%;
-    --sidebar-foreground: 204 79% 98%;
-    --sidebar-primary: 354 64% 59%;
-    --sidebar-primary-foreground: 204 79% 98%;
-    --sidebar-accent: 0 0% 11%;
-    --sidebar-accent-foreground: 204 79% 98%;
-    --sidebar-border: 204 79% 98%;
-    --sidebar-ring: 354 64% 59%;
-  }
-
-  /* .dark applied to <html> (forced) — identical values, kept for tailwind dark: variants */
-  .dark {
-    --background: 0 0% 5%;
-    --foreground: 204 79% 98%;
-    --card: 0 0% 11%;
-    --card-foreground: 204 79% 98%;
-    --popover: 0 0% 11%;
-    --popover-foreground: 204 79% 98%;
-    --primary: 354 64% 59%;
-    --primary-foreground: 204 79% 98%;
-    --secondary: 237 90% 18%;
-    --secondary-foreground: 204 79% 98%;
-    --muted: 0 0% 11%;
-    --muted-foreground: 204 79% 98%;
-    --accent: 197 97% 76%;
-    --accent-foreground: 0 0% 5%;
-    --destructive: 0 84% 60%;
-    --destructive-foreground: 204 79% 98%;
-    --border: 0 0% 15%;
-    --input: 0 0% 15%;
-    --ring: 354 64% 59%;
-    --dobbles-red: 354 64% 59%;
-    --dobbles-navy: 237 90% 18%;
-    --dobbles-blue: 209 63% 35%;
-    --dobbles-sky: 197 97% 76%;
-    --eerie-black: 0 0% 5%;
-    --ghost-white: 204 79% 98%;
-    --sidebar-background: 0 0% 5%;
-    --sidebar-foreground: 204 79% 98%;
-    --sidebar-primary: 354 64% 59%;
-    --sidebar-primary-foreground: 204 79% 98%;
-    --sidebar-accent: 0 0% 11%;
-    --sidebar-accent-foreground: 204 79% 98%;
-    --sidebar-border: 204 79% 98%;
-    --sidebar-ring: 354 64% 59%;
+    --sidebar-background: 0 0% 100%;
+    --sidebar-foreground: 215 25% 27%;
+    --sidebar-primary: 160 100% 22%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 214 19% 93%;
+    --sidebar-accent-foreground: 215 25% 27%;
+    --sidebar-border: 212 19% 85%;
+    --sidebar-ring: 159 100% 28%;
   }
 }
 
 @layer base {
   html {
-    color-scheme: dark;
+    color-scheme: light;
   }
 
-  /* Semantic tokens use rgb() so they can carry alpha via tailwind's `/XX` suffix.
-     Border is rgba(247,251,254,0.08); muted-foreground is rgba(247,251,254,0.55). */
-  * { border-color: rgb(247 251 254 / 0.08); }
+  * { border-color: #D0D7DF; }
 
   body {
-    background-color: #0D0D0D;
-    color: #F7FBFE;
+    background-color: #F1F4F8;
+    color: #334155;
     font-family: 'Montserrat', 'Segoe UI', sans-serif;
     font-weight: 400;
     -webkit-font-smoothing: antialiased;
@@ -135,7 +96,7 @@
   }
 
   a {
-    color: #85E4FD;
+    color: #00704A;
     text-decoration: none;
   }
   a:hover {
@@ -143,102 +104,36 @@
   }
 
   ::selection {
-    background: #DB5461;
-    color: #F7FBFE;
+    background: #008F5E;
+    color: #FFFFFF;
   }
 
   ::-webkit-scrollbar { width: 4px; }
-  ::-webkit-scrollbar-track { background: #0D0D0D; }
-  ::-webkit-scrollbar-thumb { background: rgba(247,251,254,0.12); border-radius: 2px; }
+  ::-webkit-scrollbar-track { background: #F1F4F8; }
+  ::-webkit-scrollbar-thumb { background: #C3CCD6; border-radius: 2px; }
 }
 
-/* Both utility classes resolve to Montserrat — brand is single-font. */
+/* Both utility classes resolve to Montserrat — single-font site. */
 .font-serif { font-family: 'Montserrat', 'Segoe UI', sans-serif; font-weight: 700; }
 .font-sans  { font-family: 'Montserrat', 'Segoe UI', sans-serif; }
 
-/* Tailwind's text-muted-foreground token wants a single color; we want it translucent.
-   Override to the spec'd rgba(247,251,254,0.55). */
-.text-muted-foreground { color: rgba(247, 251, 254, 0.55) !important; }
+/* Quiet slate for secondary text. !important because some components set a colour inline. */
+.text-muted-foreground { color: #596678 !important; }
 
-/* Existing gradient utilities — remapped to the dark surface */
-.bg-gradient-brand  { background: linear-gradient(135deg, #DB5461, #225A8E); }
-.bg-gradient-navy   { background: linear-gradient(135deg, #060A57, #225A8E); }
-.bg-gradient-subtle { background: #1D1D1D; }
-.bg-dobbles-red   { background: #DB5461; }
-.bg-dobbles-navy  { background: #060A57; }
-.bg-dobbles-blue  { background: #225A8E; }
+/* Gradient utilities */
+.bg-gradient-brand  { background: linear-gradient(135deg, #008F5E, #1C3563); }
+.bg-gradient-navy   { background: linear-gradient(135deg, #1C3563, #274A85); }
+.bg-gradient-subtle { background: #F1F4F8; }
+.bg-dobbles-red   { background: #00704A; }
+.bg-dobbles-navy  { background: #1C3563; }
+.bg-dobbles-blue  { background: #274A85; }
 
 /* Shadows */
-.shadow-soft     { box-shadow: 0 2px 8px -2px rgba(0,0,0,0.5); }
-.shadow-medium   { box-shadow: 0 4px 16px -4px rgba(0,0,0,0.55); }
-.shadow-elevated { box-shadow: 0 8px 32px -8px rgba(0,0,0,0.6); }
+.shadow-soft     { box-shadow: 0 1px 2px rgba(13,20,30,0.06), 0 2px 8px -2px rgba(13,20,30,0.10); }
+.shadow-medium   { box-shadow: 0 2px 4px rgba(13,20,30,0.06), 0 6px 16px -4px rgba(13,20,30,0.12); }
+.shadow-elevated { box-shadow: 0 4px 8px rgba(13,20,30,0.06), 0 12px 32px -8px rgba(13,20,30,0.16); }
 
 /* Hub hero gradient */
 .bg-gradient-hub-hero {
-  background: linear-gradient(135deg, #0D0D0D, #1D1D1D);
+  background: linear-gradient(135deg, #1C3563, #274A85);
 }
-
-/*
- * Hub theme — Hoodie Analytics palette (scoped to the private hub).
- * Hub.tsx adds `theme-hoodie` to <html> while /hub is mounted and removes it on unmount,
- * so the public Dobbles.AI pages and /mip keep the dark brand system above.
- * Palette read from hoodieanalytics.com's Elementor kit (post-4836.css) on 2026-12-04:
- *   green   #008F5E (accent)    deep green #00704A (text and fills that need AA contrast)
- *   navy    #1C3563 (logo lockup)
- *   slate   #334155 (primary)   #475569 (secondary)   #6A7687 (quiet text)
- *   ink     #0D141E
- *   mist    #D0D7DF (borders)   #E9ECF0 / #F1F4F8 (surfaces)   white (cards)
- * Colours only: type stays Montserrat.
- */
-@layer base {
-  html.theme-hoodie {
-    color-scheme: light;
-
-    --background: 214 33% 96%;          /* #F1F4F8 */
-    --foreground: 215 25% 27%;          /* #334155 */
-
-    --card: 0 0% 100%;
-    --card-foreground: 215 25% 27%;
-    --popover: 0 0% 100%;
-    --popover-foreground: 215 25% 27%;
-
-    --primary: 160 100% 22%;            /* #00704A */
-    --primary-foreground: 0 0% 100%;
-
-    --secondary: 219 56% 25%;           /* #1C3563 */
-    --secondary-foreground: 0 0% 100%;
-
-    --muted: 214 19% 93%;               /* #E9ECF0 */
-    --muted-foreground: 215 12% 47%;    /* #6A7687 */
-
-    --accent: 219 56% 25%;              /* #1C3563 */
-    --accent-foreground: 0 0% 100%;
-
-    --destructive: 0 72% 45%;
-    --destructive-foreground: 0 0% 100%;
-
-    --border: 212 19% 85%;              /* #D0D7DF */
-    --input: 212 19% 85%;
-    --ring: 159 100% 28%;               /* #008F5E */
-  }
-
-  html.theme-hoodie body {
-    background-color: #F1F4F8;
-    color: #334155;
-  }
-
-  /* :where() keeps these at the specificity of the global rules they replace,
-     so Tailwind utilities (border-border/50, text-foreground, ...) still win. */
-  :where(html.theme-hoodie) * { border-color: #D0D7DF; }
-  :where(html.theme-hoodie) a { color: #00704A; }
-
-  html.theme-hoodie ::selection { background: #008F5E; color: #FFFFFF; }
-  html.theme-hoodie ::-webkit-scrollbar-track { background: #F1F4F8; }
-  html.theme-hoodie ::-webkit-scrollbar-thumb { background: #C3CCD6; }
-}
-
-html.theme-hoodie .text-muted-foreground { color: #6A7687 !important; }
-html.theme-hoodie .bg-gradient-subtle { background: #F1F4F8; }
-html.theme-hoodie .shadow-soft     { box-shadow: 0 1px 2px rgba(13,20,30,0.06), 0 2px 8px -2px rgba(13,20,30,0.10); }
-html.theme-hoodie .shadow-medium   { box-shadow: 0 2px 4px rgba(13,20,30,0.06), 0 6px 16px -4px rgba(13,20,30,0.12); }
-html.theme-hoodie .shadow-elevated { box-shadow: 0 4px 8px rgba(13,20,30,0.06), 0 12px 32px -8px rgba(13,20,30,0.16); }

@@ -13,7 +13,7 @@ const components: Components = {
         fontFamily: "Montserrat, sans-serif",
         fontWeight: 700,
         fontSize: "32px",
-        color: "#F7FBFE",
+        color: "#334155",
         marginTop: "2.5rem",
         marginBottom: "1.25rem",
         lineHeight: 1.2,
@@ -28,7 +28,7 @@ const components: Components = {
         fontFamily: "Montserrat, sans-serif",
         fontWeight: 700,
         fontSize: "22px",
-        color: "#F7FBFE",
+        color: "#334155",
         marginTop: "2.5rem",
         marginBottom: "1rem",
         lineHeight: 1.3,
@@ -39,7 +39,7 @@ const components: Components = {
           display: "block",
           width: "32px",
           height: "3px",
-          background: "#DB5461",
+          background: "#008F5E",
           marginBottom: "12px",
         }}
       />
@@ -52,7 +52,7 @@ const components: Components = {
         fontFamily: "Montserrat, sans-serif",
         fontWeight: 700,
         fontSize: "18px",
-        color: "#F7FBFE",
+        color: "#334155",
         marginTop: "2rem",
         marginBottom: "0.75rem",
         lineHeight: 1.35,
@@ -67,7 +67,7 @@ const components: Components = {
         fontFamily: "Montserrat, sans-serif",
         fontWeight: 400,
         fontSize: "15.5px",
-        color: "rgba(247,251,254,0.78)",
+        color: "#475569",
         lineHeight: 1.78,
         marginBottom: "1.25rem",
       }}
@@ -78,7 +78,7 @@ const components: Components = {
   a: ({ href, children }) => (
     <a
       href={href}
-      style={{ color: "#85E4FD", textDecoration: "none" }}
+      style={{ color: "#00704A", textDecoration: "none" }}
       onMouseEnter={(e) => (e.currentTarget.style.textDecoration = "underline")}
       onMouseLeave={(e) => (e.currentTarget.style.textDecoration = "none")}
       target={href?.startsWith("http") ? "_blank" : undefined}
@@ -90,13 +90,13 @@ const components: Components = {
   blockquote: ({ children }) => (
     <blockquote
       style={{
-        borderLeft: "3px solid #DB5461",
-        background: "rgba(219,84,97,0.05)",
+        borderLeft: "3px solid #008F5E",
+        background: "rgba(0,143,94,0.05)",
         padding: "16px 20px",
         margin: "1.5rem 0",
         fontFamily: "Montserrat, sans-serif",
         fontSize: "15.5px",
-        color: "rgba(247,251,254,0.78)",
+        color: "#475569",
         lineHeight: 1.78,
       }}
     >
@@ -121,7 +121,7 @@ const components: Components = {
         marginBottom: "1.25rem",
         fontFamily: "Montserrat, sans-serif",
         fontSize: "15.5px",
-        color: "rgba(247,251,254,0.78)",
+        color: "#475569",
         lineHeight: 1.78,
       }}
     >
@@ -145,7 +145,7 @@ const components: Components = {
           marginBottom: "0.5rem",
           fontFamily: "Montserrat, sans-serif",
           fontSize: "15.5px",
-          color: "rgba(247,251,254,0.78)",
+          color: "#475569",
           lineHeight: 1.78,
         }}
       >
@@ -157,7 +157,7 @@ const components: Components = {
             width: "5px",
             height: "5px",
             borderRadius: "50%",
-            background: "#DB5461",
+            background: "#008F5E",
           }}
         />
         {children}
@@ -171,7 +171,7 @@ const components: Components = {
       <strong
         style={{
           fontWeight: 700,
-          color: inOrderedListItem ? "#85E4FD" : "#F7FBFE",
+          color: inOrderedListItem ? "#00704A" : "#334155",
         }}
       >
         {children}
@@ -186,12 +186,12 @@ const components: Components = {
           className={className}
           style={{
             display: "block",
-            background: "rgba(247,251,254,0.05)",
+            background: "#E9ECF0",
             padding: "16px",
             borderRadius: "6px",
             fontFamily: "ui-monospace, SFMono-Regular, Menlo, monospace",
             fontSize: "14px",
-            color: "#F7FBFE",
+            color: "#334155",
             overflowX: "auto",
             lineHeight: 1.6,
           }}
@@ -203,12 +203,12 @@ const components: Components = {
     return (
       <code
         style={{
-          background: "rgba(247,251,254,0.08)",
+          background: "#E9ECF0",
           padding: "2px 6px",
           borderRadius: "4px",
           fontFamily: "ui-monospace, SFMono-Regular, Menlo, monospace",
           fontSize: "0.9em",
-          color: "#F7FBFE",
+          color: "#334155",
         }}
       >
         {children}
@@ -219,7 +219,7 @@ const components: Components = {
     <hr
       style={{
         border: 0,
-        borderTop: "1px solid rgba(247,251,254,0.1)",
+        borderTop: "1px solid #D0D7DF",
         margin: "2.5rem 0",
       }}
     />
@@ -260,7 +260,7 @@ export function ArticleRenderer({ filePath }: ArticleRendererProps) {
   }, [filePath]);
 
   return (
-    <div style={{ background: "#0D0D0D" }}>
+    <div style={{ background: "#FFFFFF" }}>
       <article
         style={{
           maxWidth: "720px",
@@ -272,7 +272,7 @@ export function ArticleRenderer({ filePath }: ArticleRendererProps) {
           <p
             style={{
               fontFamily: "Montserrat, sans-serif",
-              color: "rgba(247,251,254,0.5)",
+              color: "#596678",
               fontSize: "15.5px",
             }}
           >
@@ -283,7 +283,7 @@ export function ArticleRenderer({ filePath }: ArticleRendererProps) {
           <p
             style={{
               fontFamily: "Montserrat, sans-serif",
-              color: "#DB5461",
+              color: "#00704A",
               fontSize: "15.5px",
             }}
           >

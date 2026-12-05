@@ -5,7 +5,7 @@ export function AuthorBio() {
         maxWidth: "720px",
         margin: "0 auto",
         padding: "48px 24px 80px",
-        borderTop: "1px solid rgba(247,251,254,0.1)",
+        borderTop: "1px solid #D0D7DF",
       }}
     >
       <div style={{ display: "flex", gap: "20px", alignItems: "flex-start" }}>
@@ -15,14 +15,14 @@ export function AuthorBio() {
             width: "64px",
             height: "64px",
             borderRadius: "50%",
-            background: "linear-gradient(135deg, #225A8E 0%, #060A57 100%)",
+            background: "linear-gradient(135deg, #274A85 0%, #1C3563 100%)",
             display: "flex",
             alignItems: "center",
             justifyContent: "center",
             fontFamily: "Montserrat, sans-serif",
             fontWeight: 700,
             fontSize: "20px",
-            color: "#F7FBFE",
+            color: "#FFFFFF",
             letterSpacing: "0.04em",
           }}
         >
@@ -34,7 +34,7 @@ export function AuthorBio() {
               fontFamily: "Montserrat, sans-serif",
               fontWeight: 700,
               fontSize: "16px",
-              color: "#F7FBFE",
+              color: "#334155",
               marginBottom: "6px",
             }}
           >
@@ -45,7 +45,7 @@ export function AuthorBio() {
               fontFamily: "Montserrat, sans-serif",
               fontWeight: 400,
               fontSize: "14.5px",
-              color: "rgba(247,251,254,0.72)",
+              color: "#475569",
               lineHeight: 1.65,
               margin: 0,
               marginBottom: "10px",
@@ -62,7 +62,7 @@ export function AuthorBio() {
               fontFamily: "Montserrat, sans-serif",
               fontSize: "14px",
               fontWeight: 500,
-              color: "#85E4FD",
+              color: "#00704A",
               textDecoration: "none",
             }}
             onMouseEnter={(e) => (e.currentTarget.style.textDecoration = "underline")}

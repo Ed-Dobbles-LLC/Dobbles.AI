@@ -22,7 +22,7 @@ const linkBase: React.CSSProperties = {
   fontWeight: 600,
   fontSize: "13px",
   letterSpacing: "0.01em",
-  color: "rgba(247,251,254,0.55)",
+  color: "rgba(255,255,255,0.80)",
   textDecoration: "none",
   transition: "color 150ms ease",
 };
@@ -57,8 +57,8 @@ export function SiteNav() {
         position: "sticky",
         top: 0,
         zIndex: 100,
-        background: "#0D0D0D",
-        borderBottom: "1px solid rgba(247,251,254,0.08)",
+        background: "#1C3563",
+        borderBottom: "1px solid rgba(255,255,255,0.12)",
       }}
     >
       <div
@@ -82,8 +82,8 @@ export function SiteNav() {
           }}
           onClick={() => setOpen(false)}
         >
-          <span style={{ color: "#F7FBFE" }}>Dobbles</span>
-          <span style={{ color: "#DB5461" }}>.AI</span>
+          <span style={{ color: "#FFFFFF" }}>Dobbles</span>
+          <span style={{ color: "#50BB80" }}>.AI</span>
         </Link>
 
         <nav className="site-nav-desktop" style={{ gap: "28px", alignItems: "center" }}>
@@ -101,7 +101,7 @@ export function SiteNav() {
           style={{
             background: "transparent",
             border: "none",
-            color: "#F7FBFE",
+            color: "#FFFFFF",
             padding: "10px",
             margin: "-10px",
             cursor: "pointer",
@@ -121,8 +121,8 @@ export function SiteNav() {
         <div
           className="site-nav-mobile-panel"
           style={{
-            borderTop: "1px solid rgba(247,251,254,0.08)",
-            background: "#0D0D0D",
+            borderTop: "1px solid rgba(255,255,255,0.12)",
+            background: "#1C3563",
           }}
         >
           <div
@@ -145,7 +145,7 @@ export function SiteNav() {
       )}
 
       <style>{`
-        .site-nav-link:hover { color: #F7FBFE !important; }
+        .site-nav-link:hover { color: #FFFFFF !important; }
         .site-nav-desktop { display: none; }
         .site-nav-toggle { display: inline-flex; }
         @media (min-width: 768px) {

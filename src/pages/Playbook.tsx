@@ -4,7 +4,7 @@ import { PLAYBOOK_DOCS } from "@/data/playbook";
 
 export default function Playbook() {
   return (
-    <div style={{ background: "#0D0D0D", minHeight: "100vh" }}>
+    <div style={{ background: "#F1F4F8", minHeight: "100vh" }}>
       <SiteNav />
 
       <header
@@ -19,7 +19,7 @@ export default function Playbook() {
             fontFamily: "Montserrat, sans-serif",
             fontWeight: 700,
             fontSize: "11px",
-            color: "#DB5461",
+            color: "#00704A",
             textTransform: "uppercase",
             letterSpacing: "0.15em",
             marginBottom: "20px",
@@ -34,7 +34,7 @@ export default function Playbook() {
             fontSize: "clamp(32px, 5vw, 48px)",
             lineHeight: 1.1,
             letterSpacing: "-0.01em",
-            color: "#F7FBFE",
+            color: "#334155",
             margin: 0,
             marginBottom: "16px",
           }}
@@ -46,7 +46,7 @@ export default function Playbook() {
             fontFamily: "Montserrat, sans-serif",
             fontWeight: 400,
             fontSize: "16px",
-            color: "rgba(247,251,254,0.72)",
+            color: "#475569",
             lineHeight: 1.65,
             maxWidth: "720px",
             margin: 0,
@@ -81,8 +81,8 @@ export default function Playbook() {
                 className="playbook-card"
                 style={{
                   display: "block",
-                  background: "#1D1D1D",
-                  border: "1px solid rgba(247,251,254,0.08)",
+                  background: "#FFFFFF",
+                  border: "1px solid #D0D7DF",
                   borderRadius: "8px",
                   padding: "24px 28px",
                   textDecoration: "none",
@@ -95,7 +95,7 @@ export default function Playbook() {
                     fontWeight: 700,
                     fontSize: "20px",
                     lineHeight: 1.3,
-                    color: "#F7FBFE",
+                    color: "#334155",
                     margin: 0,
                     marginBottom: "8px",
                     letterSpacing: "-0.005em",
@@ -108,7 +108,7 @@ export default function Playbook() {
                     fontFamily: "Montserrat, sans-serif",
                     fontWeight: 400,
                     fontSize: "14.5px",
-                    color: "rgba(247,251,254,0.70)",
+                    color: "#475569",
                     lineHeight: 1.6,
                     margin: 0,
                   }}
@@ -123,8 +123,8 @@ export default function Playbook() {
         <section
           style={{
             marginTop: "48px",
-            background: "#1D1D1D",
-            border: "1px solid rgba(247,251,254,0.08)",
+            background: "#FFFFFF",
+            border: "1px solid #D0D7DF",
             borderRadius: "8px",
             padding: "32px",
             display: "flex",
@@ -138,7 +138,7 @@ export default function Playbook() {
               fontFamily: "Montserrat, sans-serif",
               fontWeight: 700,
               fontSize: "20px",
-              color: "#F7FBFE",
+              color: "#334155",
               margin: 0,
               lineHeight: 1.3,
             }}
@@ -150,7 +150,7 @@ export default function Playbook() {
               fontFamily: "Montserrat, sans-serif",
               fontWeight: 400,
               fontSize: "14.5px",
-              color: "rgba(247,251,254,0.72)",
+              color: "#475569",
               lineHeight: 1.65,
               margin: 0,
             }}
@@ -166,8 +166,8 @@ export default function Playbook() {
               display: "inline-flex",
               alignItems: "center",
               justifyContent: "center",
-              background: "#DB5461",
-              color: "#F7FBFE",
+              background: "#00704A",
+              color: "#FFFFFF",
               fontFamily: "Montserrat, sans-serif",
               fontWeight: 700,
               fontSize: "15px",
@@ -184,7 +184,7 @@ export default function Playbook() {
 
       <style>{`
         .playbook-card:hover {
-          border-color: rgba(219,84,97,0.4) !important;
+          border-color: rgba(0,143,94,0.4) !important;
           transform: translateY(-1px);
         }
       `}</style>

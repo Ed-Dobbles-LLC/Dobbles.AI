@@ -13,13 +13,6 @@ export default function Hub() {
   const navigate = useNavigate();
   const [greeting, setGreeting] = useState("");
 
-  // The hub wears the Hoodie palette; the public site and /mip keep the Dobbles.AI dark system.
-  // The class lives on <html> so the body, scrollbar and any portalled UI pick it up too.
-  useEffect(() => {
-    document.documentElement.classList.add("theme-hoodie");
-    return () => document.documentElement.classList.remove("theme-hoodie");
-  }, []);
-
   useEffect(() => {
     const updateGreeting = () => {
       const h = new Date().getHours();

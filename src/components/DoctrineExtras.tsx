@@ -11,40 +11,40 @@ interface FileCard {
 const FILES: FileCard[] = [
   {
     badge: "CORE",
-    badgeColor: "#DB5461",
-    badgeTextColor: "#F7FBFE",
+    badgeColor: "#00704A",
+    badgeTextColor: "#FFFFFF",
     filename: "DOCTRINE_ANNOTATED.md",
     description:
       "Behavioral contract, quality gate, risk gates, precedence rules, prompt injection defense, confidence rubric.",
   },
   {
     badge: "BRAND",
-    badgeColor: "#00B98E",
-    badgeTextColor: "#0D0D0D",
+    badgeColor: "#008F5E",
+    badgeTextColor: "#FFFFFF",
     filename: "BRAND_ANNOTATED.md",
     description:
       "Semantic color roles, typography, chart defaults, CSS variables.",
   },
   {
     badge: "STACK",
-    badgeColor: "#3273DB",
-    badgeTextColor: "#F7FBFE",
+    badgeColor: "#1C3563",
+    badgeTextColor: "#FFFFFF",
     filename: "STACK_ANNOTATED.md",
     description:
       "Tech stack declarations, env var verification, deployment guardrails.",
   },
   {
     badge: "SKILLS",
-    badgeColor: "#85E4FD",
-    badgeTextColor: "#0D0D0D",
+    badgeColor: "#475569",
+    badgeTextColor: "#FFFFFF",
     filename: "SKILLS_ANNOTATED.md",
     description:
       "Tool catalog, connector permissions, skill chaining workflows.",
   },
   {
     badge: "PROJ",
-    badgeColor: "#225A8E",
-    badgeTextColor: "#F7FBFE",
+    badgeColor: "#274A85",
+    badgeTextColor: "#FFFFFF",
     filename: "PROJECT_EXAMPLE.md",
     description:
       "Per-project scaffold. Architecture notes, scar-tissue rules.",
@@ -76,7 +76,7 @@ export function DoctrineExtras() {
             fontFamily: "Montserrat, sans-serif",
             fontWeight: 700,
             fontSize: "22px",
-            color: "#F7FBFE",
+            color: "#334155",
             marginTop: 0,
             marginBottom: "20px",
             lineHeight: 1.3,
@@ -87,7 +87,7 @@ export function DoctrineExtras() {
               display: "block",
               width: "32px",
               height: "3px",
-              background: "#DB5461",
+              background: "#008F5E",
               marginBottom: "12px",
             }}
           />
@@ -98,7 +98,7 @@ export function DoctrineExtras() {
             fontFamily: "Montserrat, sans-serif",
             fontWeight: 400,
             fontSize: "15.5px",
-            color: "rgba(247,251,254,0.78)",
+            color: "#475569",
             lineHeight: 1.78,
             marginBottom: "24px",
           }}
@@ -121,8 +121,8 @@ export function DoctrineExtras() {
                 display: "flex",
                 alignItems: "flex-start",
                 gap: "16px",
-                background: "#1D1D1D",
-                border: "1px solid rgba(247,251,254,0.08)",
+                background: "#F1F4F8",
+                border: "1px solid #D0D7DF",
                 borderRadius: "8px",
                 padding: "16px",
               }}
@@ -149,7 +149,7 @@ export function DoctrineExtras() {
                   style={{
                     fontFamily: "ui-monospace, SFMono-Regular, Menlo, monospace",
                     fontSize: "13.5px",
-                    color: "#F7FBFE",
+                    color: "#334155",
                     marginBottom: "6px",
                     fontWeight: 500,
                     wordBreak: "break-word",
@@ -161,7 +161,7 @@ export function DoctrineExtras() {
                   style={{
                     fontFamily: "Montserrat, sans-serif",
                     fontSize: "14px",
-                    color: "rgba(247,251,254,0.70)",
+                    color: "#475569",
                     lineHeight: 1.6,
                   }}
                 >
@@ -180,8 +180,8 @@ export function DoctrineExtras() {
             display: "inline-flex",
             alignItems: "center",
             justifyContent: "center",
-            background: "#DB5461",
-            color: "#F7FBFE",
+            background: "#00704A",
+            color: "#FFFFFF",
             fontFamily: "Montserrat, sans-serif",
             fontWeight: 700,
             fontSize: "15px",
@@ -198,8 +198,8 @@ export function DoctrineExtras() {
       {/* Email signup */}
       <section
         style={{
-          background: "#1D1D1D",
-          border: "1px solid rgba(247,251,254,0.08)",
+          background: "#F1F4F8",
+          border: "1px solid #D0D7DF",
           borderRadius: "8px",
           padding: "32px",
         }}
@@ -209,7 +209,7 @@ export function DoctrineExtras() {
             fontFamily: "Montserrat, sans-serif",
             fontWeight: 700,
             fontSize: "20px",
-            color: "#F7FBFE",
+            color: "#334155",
             margin: 0,
             marginBottom: "10px",
             lineHeight: 1.3,
@@ -222,7 +222,7 @@ export function DoctrineExtras() {
             fontFamily: "Montserrat, sans-serif",
             fontWeight: 400,
             fontSize: "14.5px",
-            color: "rgba(247,251,254,0.72)",
+            color: "#475569",
             lineHeight: 1.65,
             marginBottom: "20px",
           }}
@@ -236,7 +236,7 @@ export function DoctrineExtras() {
               fontFamily: "Montserrat, sans-serif",
               fontWeight: 500,
               fontSize: "14.5px",
-              color: "#85E4FD",
+              color: "#00704A",
               margin: 0,
             }}
           >
@@ -259,13 +259,13 @@ export function DoctrineExtras() {
               placeholder="you@example.com"
               style={{
                 flex: "1 1 220px",
-                background: "#0D0D0D",
-                border: "1px solid rgba(247,251,254,0.12)",
+                background: "#FFFFFF",
+                border: "1px solid #D0D7DF",
                 borderRadius: "6px",
                 padding: "12px 14px",
                 fontFamily: "Montserrat, sans-serif",
                 fontSize: "14.5px",
-                color: "#F7FBFE",
+                color: "#334155",
                 outline: "none",
               }}
             />
@@ -273,8 +273,8 @@ export function DoctrineExtras() {
               type="submit"
               className="plausible-event-name=Email+Signup"
               style={{
-                background: "#DB5461",
-                color: "#F7FBFE",
+                background: "#00704A",
+                color: "#FFFFFF",
                 border: "none",
                 borderRadius: "6px",
                 padding: "12px 24px",

@@ -97,7 +97,7 @@ const launchButtons: LaunchButton[] = [
 const baseClasses =
   "min-h-[80px] h-auto p-3 flex flex-col items-center justify-center gap-2 border-0 rounded-md transition-all duration-200 hover:scale-[1.02] [&_svg]:size-5";
 
-// Hoodie palette (see the theme-hoodie block in index.css).
+// Hoodie palette (see the header of index.css).
 // Primary rows: navy = Dobbles.AI, green = Hoodie, slate = personal.
 const identityClasses: Record<Identity, string> = {
   dobbles: "bg-[#1C3563] hover:bg-[#274A85] text-white",

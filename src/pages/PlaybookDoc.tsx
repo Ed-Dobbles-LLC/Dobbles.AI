@@ -23,7 +23,7 @@ export default function PlaybookDoc() {
   if (!doc) return <Navigate to="/playbook" replace />;
 
   return (
-    <div style={{ background: "#0D0D0D", minHeight: "100vh" }}>
+    <div style={{ background: "#FFFFFF", minHeight: "100vh" }}>
       <SiteNav />
 
       <header
@@ -38,7 +38,7 @@ export default function PlaybookDoc() {
             fontFamily: "Montserrat, sans-serif",
             fontWeight: 700,
             fontSize: "11px",
-            color: "#DB5461",
+            color: "#00704A",
             textTransform: "uppercase",
             letterSpacing: "0.15em",
             marginBottom: "20px",
@@ -52,7 +52,7 @@ export default function PlaybookDoc() {
             fontWeight: 800,
             fontSize: "clamp(28px, 5vw, 42px)",
             lineHeight: 1.15,
-            color: "#F7FBFE",
+            color: "#334155",
             margin: 0,
             marginBottom: "16px",
             letterSpacing: "-0.01em",
@@ -65,7 +65,7 @@ export default function PlaybookDoc() {
             fontFamily: "Montserrat, sans-serif",
             fontWeight: 400,
             fontSize: "15.5px",
-            color: "rgba(247,251,254,0.72)",
+            color: "#475569",
             lineHeight: 1.65,
             margin: 0,
           }}
@@ -85,7 +85,7 @@ export default function PlaybookDoc() {
       >
         <div
           style={{
-            borderTop: "1px solid rgba(247,251,254,0.1)",
+            borderTop: "1px solid #D0D7DF",
             paddingTop: "40px",
             display: "flex",
             flexDirection: "column",
@@ -101,8 +101,8 @@ export default function PlaybookDoc() {
               display: "inline-flex",
               alignItems: "center",
               justifyContent: "center",
-              background: "#DB5461",
-              color: "#F7FBFE",
+              background: "#00704A",
+              color: "#FFFFFF",
               fontFamily: "Montserrat, sans-serif",
               fontWeight: 700,
               fontSize: "15px",
@@ -124,7 +124,7 @@ export default function PlaybookDoc() {
               fontFamily: "Montserrat, sans-serif",
               fontWeight: 500,
               fontSize: "14px",
-              color: "#85E4FD",
+              color: "#00704A",
               textDecoration: "none",
             }}
           >
