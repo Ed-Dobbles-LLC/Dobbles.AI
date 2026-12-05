@@ -17,7 +17,7 @@ Two apps in one repo, sharing components:
 - **LaunchButtons** (`src/components/LaunchButtons.tsx`): Grid of icon buttons for Google apps, AI tools, and productivity apps. Each entry has `name`, `url`, `icon`, `tier`, plus `identity` (primary tier) or `family` (secondary tier). Primary tier renders one row per identity: Dobbles.AI (navy), Hoodie (green, `ed@hoodieanalytics.com`), personal/general (slate). The three Claude buttons all open `claude.ai` — Claude has no per-account URL.
 - **MyTools** (`src/components/MyTools.tsx`): Card list of tools the user has built (Job Hunt, AR Intel, Menu Intelligence, AI CPO, Org Chart). Each entry has `name`, `description`, `url`, `icon`, `status`. When the user asks to add a new tool/app, add it here. Note: `status` is a hard-coded literal, not a live reachability check — a tile can read LIVE while its target returns 404. Verify the URL before setting it.
 - All widget components use semantic tokens (`bg-primary`, `bg-accent`, `bg-secondary`, `text-primary`, `text-accent`)
-- **Hub theme:** the hub wears the Hoodie Analytics palette (light: white cards, slate text, green `#008F5E`/`#00704A`, navy `#1C3563`). `Hub.tsx` adds `theme-hoodie` to `<html>` while `/hub` is mounted; the `html.theme-hoodie` block at the end of `src/index.css` remaps the semantic tokens. Public pages and `/mip` stay on the dark Dobbles.AI system. Colours only — type is still Montserrat.
+- **Site palette:** the whole site (public pages, hub, `/mip`, `/mip/brands`) wears the Hoodie Analytics palette, light scheme: page `#F1F4F8`, white cards, slate text `#334155`, green `#008F5E`/`#00704A`, navy `#1C3563`, logo green `#50BB80` on navy. Tokens live in `:root` in `src/index.css` (header comment lists the palette and its source). Pages with inline styles use the same hex values directly. `/mip/ops` keeps its own self-contained dark console palette. `src/pages/Home.tsx` is unrouted legacy and still carries the old colours.
 
 ## Current Deployment
 
@@ -43,17 +43,14 @@ Magic link auth works end-to-end. Supabase Site URL is set to `https://dobbles.a
 
 ## Known Deviations from Doctrine
 
-### Colors — FIXED
-CSS HSL values now match the doctrine hex palette exactly:
-- Coral Red: `#DB5461` → `hsl(354 64% 59%)`
-- Navy: `#060A57` → `hsl(237 90% 18%)`
-- Steel Blue: `#225A8E` → `hsl(209 63% 35%)`
+### Colors — Hoodie palette (Ed's instruction, 2026-12-04)
+The site no longer uses the doctrine palette (coral `#DB5461`, navy `#060A57`, steel `#225A8E`, dark surfaces). Ed asked for the site, public pages included, in Hoodie Analytics' colours. This is a deliberate deviation from DOCTRINE.md and the brand module: do not "fix" it back to coral/navy without his say-so. The published Playbook page `/playbook/brand` still documents the old palette as content.
 
 ### Fonts
 Doctrine specifies Montserrat. This site uses Instrument Serif (headings) + DM Sans (body). This is a deliberate aesthetic choice for the portfolio — intentional exception.
 
-### Dark Mode — FIXED
-Dark mode toggle implemented via `next-themes`. Light/dark toggle in SiteNav and Hub header. `darkMode: ["class"]` in Tailwind, dark CSS variables in `index.css`.
+### Dark Mode — removed
+The site is light-only. `<html>` no longer carries `class="dark"` and there is no theme toggle; `:root` holds the only token set.
 
 ### Stack
 React + Supabase instead of doctrine's default Python + Railway. Justified: this is a frontend-only site. See PROJECT.md for details.

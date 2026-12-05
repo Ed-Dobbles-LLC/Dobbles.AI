@@ -44,7 +44,7 @@ export default function FieldNoteArticle() {
   if (!note) return <Navigate to="/field-notes" replace />;
 
   return (
-    <div style={{ background: "#0D0D0D", minHeight: "100vh" }}>
+    <div style={{ background: "#FFFFFF", minHeight: "100vh" }}>
       <SiteNav />
 
       <header
@@ -59,7 +59,7 @@ export default function FieldNoteArticle() {
             fontFamily: "Montserrat, sans-serif",
             fontWeight: 700,
             fontSize: "11px",
-            color: "#DB5461",
+            color: "#00704A",
             textTransform: "uppercase",
             letterSpacing: "0.15em",
             marginBottom: "20px",
@@ -73,7 +73,7 @@ export default function FieldNoteArticle() {
             fontWeight: 800,
             fontSize: "clamp(28px, 5vw, 42px)",
             lineHeight: 1.15,
-            color: "#F7FBFE",
+            color: "#334155",
             margin: 0,
             marginBottom: "20px",
             letterSpacing: "-0.01em",
@@ -85,7 +85,7 @@ export default function FieldNoteArticle() {
           style={{
             fontFamily: "Montserrat, sans-serif",
             fontSize: "13px",
-            color: "rgba(247,251,254,0.55)",
+            color: "#596678",
             display: "flex",
             gap: "12px",
             alignItems: "center",

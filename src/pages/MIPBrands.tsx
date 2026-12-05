@@ -30,7 +30,7 @@ import {
 const MIP_API = "https://mip-service-production.up.railway.app";
 
 // Brand color palette — cycles for each brand added
-const BRAND_COLORS = ["#DB5461", "#00B98E", "#85E4FD", "#3273DB", "#FFB347"];
+const BRAND_COLORS = ["#00704A", "#1C3563", "#B45309", "#475569", "#4A6FA5"];
 
 interface Variant {
   name: string;
@@ -342,7 +342,7 @@ export default function MIPBrands() {
       <div className="relative border-b border-border/60 overflow-hidden">
         <div
           className="absolute inset-0 pointer-events-none"
-          style={{ background: "radial-gradient(ellipse at 60% 50%, hsl(354 64% 59% / 0.08) 0%, transparent 70%)" }}
+          style={{ background: "radial-gradient(ellipse at 60% 50%, hsl(159 100% 28% / 0.08) 0%, transparent 70%)" }}
         />
         <div className="max-w-7xl mx-auto px-6 py-8 relative">
           <div className="flex items-center gap-3 mb-1.5">
@@ -629,7 +629,7 @@ export default function MIPBrands() {
                 <div className="p-4 rounded-lg border border-border/30 bg-background/50">
                   <p className="font-sans text-sm text-foreground font-medium">
                     Found{" "}
-                    <span className="text-[#00B98E]">{rescanCount}</span>{" "}
+                    <span className="text-[#00704A]">{rescanCount}</span>{" "}
                     additional brand mention{rescanCount !== 1 ? "s" : ""} in captured menu data
                   </p>
                 </div>
@@ -654,7 +654,7 @@ export default function MIPBrands() {
                 const brandIdx = brands.findIndex((b) =>
                   b.variants.some((v) => v.name === match.brand_variant)
                 );
-                const matchColor = brandIdx >= 0 ? getBrandColor(brandIdx) : "#85E4FD";
+                const matchColor = brandIdx >= 0 ? getBrandColor(brandIdx) : "#1C3563";
 
                 return (
                   <div

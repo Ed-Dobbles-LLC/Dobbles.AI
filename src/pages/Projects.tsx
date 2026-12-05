@@ -6,8 +6,8 @@ import { MoveRight } from "lucide-react";
 
 const STATUS_COLORS: Record<string, string> = {
   Live:     "bg-primary/15 text-primary border-primary/30",
-  Shipped:  "bg-blue-500/15 text-blue-400 border-blue-500/30",
-  Building: "bg-amber-500/15 text-amber-400 border-amber-500/30",
+  Shipped:  "bg-[#1C3563]/10 text-[#1C3563] border-[#1C3563]/30",
+  Building: "bg-amber-500/15 text-amber-800 border-amber-500/40",
 };
 
 export default function Projects() {
@@ -34,7 +34,7 @@ export default function Projects() {
 
               <div className="flex flex-wrap gap-2 mb-5">
                 {project.tags.map((t) => (
-                  <span key={t} className="font-sans text-xs px-2.5 py-1 rounded-full bg-secondary text-muted-foreground">
+                  <span key={t} className="font-sans text-xs px-2.5 py-1 rounded-full bg-muted text-muted-foreground">
                     {t}
                   </span>
                 ))}

@@ -393,7 +393,7 @@ export default function MIP() {
       <div className="relative border-b border-border/60 overflow-hidden">
         <div
           className="absolute inset-0 pointer-events-none"
-          style={{ background: "radial-gradient(ellipse at 60% 50%, hsl(354 64% 59% / 0.08) 0%, transparent 70%)" }}
+          style={{ background: "radial-gradient(ellipse at 60% 50%, hsl(159 100% 28% / 0.08) 0%, transparent 70%)" }}
         />
         <div className="max-w-7xl mx-auto px-6 py-8 relative">
           <div className="flex items-center gap-3 mb-1.5">
@@ -603,7 +603,7 @@ export default function MIP() {
                     runStatus.status === "running"
                       ? "bg-primary/20 text-primary"
                       : runStatus.status === "completed"
-                      ? "bg-[#00B98E]/20 text-[#00B98E]"
+                      ? "bg-[#008F5E]/10 text-[#00704A]"
                       : runStatus.status === "failed"
                       ? "bg-destructive/20 text-destructive"
                       : ""
@@ -647,8 +647,8 @@ export default function MIP() {
                           runStatus.status === "failed"
                             ? "hsl(0 84% 60%)"
                             : runStatus.status === "completed"
-                            ? "hsl(160 100% 36%)"
-                            : "linear-gradient(90deg, hsl(354 64% 59%), hsl(209 63% 42%))",
+                            ? "hsl(159 100% 28%)"
+                            : "linear-gradient(90deg, hsl(159 100% 28%), hsl(219 56% 25%))",
                       }}
                     />
                   </div>
@@ -663,14 +663,14 @@ export default function MIP() {
                       style={{
                         background:
                           stage.status === "in_progress"
-                            ? "hsl(354 64% 59% / 0.06)"
+                            ? "hsl(159 100% 28% / 0.06)"
                             : stage.status === "failed"
                             ? "hsl(0 84% 60% / 0.06)"
                             : "transparent",
                       }}
                     >
                       {stage.status === "completed" && (
-                        <CheckCircle2 className="w-4 h-4 text-[hsl(160,100%,36%)] flex-shrink-0" />
+                        <CheckCircle2 className="w-4 h-4 text-[#00704A] flex-shrink-0" />
                       )}
                       {stage.status === "in_progress" && (
                         <Loader2 className="w-4 h-4 text-primary animate-spin flex-shrink-0" />

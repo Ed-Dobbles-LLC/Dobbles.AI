@@ -41,11 +41,11 @@ function statusVariant(status: string) {
     case "capturing":
     case "extracting":
     case "running":
-      return "bg-[#00B98E]/20 text-[#00B98E]";
+      return "bg-[#008F5E]/10 text-[#00704A]";
     case "completed":
-      return "bg-[#3273DB]/20 text-[#3273DB]";
+      return "bg-[#1C3563]/10 text-[#1C3563]";
     case "queued":
-      return "bg-[#85E4FD]/20 text-[#85E4FD]";
+      return "bg-[#475569]/10 text-[#475569]";
     case "failed":
     case "cancelled":
     case "budget_exhausted":
@@ -56,16 +56,16 @@ function statusVariant(status: string) {
 }
 
 function coverageBg(pct: number): string {
-  if (pct >= 80) return "bg-[#00B98E]/10";
-  if (pct >= 50) return "bg-[#3273DB]/10";
-  if (pct >= 20) return "bg-[#85E4FD]/8";
+  if (pct >= 80) return "bg-[#008F5E]/10";
+  if (pct >= 50) return "bg-[#1C3563]/10";
+  if (pct >= 20) return "bg-[#475569]/5";
   if (pct > 0) return "bg-destructive/8";
   return "";
 }
 
 function Delta({ value }: { value: number }) {
   if (!value) return <span className="text-muted-foreground/30">—</span>;
-  return <span className="text-[#00B98E] text-[11px] font-medium">+{value.toLocaleString()}</span>;
+  return <span className="text-[#00704A] text-[11px] font-medium">+{value.toLocaleString()}</span>;
 }
 
 function CoverageCell({ num, denom }: { num: number; denom: number }) {

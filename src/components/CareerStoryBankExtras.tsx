@@ -82,7 +82,7 @@ export function CareerStoryBankExtras() {
             fontFamily: "Montserrat, sans-serif",
             fontWeight: 700,
             fontSize: "22px",
-            color: "#F7FBFE",
+            color: "#334155",
             marginTop: 0,
             marginBottom: "20px",
             lineHeight: 1.3,
@@ -93,7 +93,7 @@ export function CareerStoryBankExtras() {
               display: "block",
               width: "32px",
               height: "3px",
-              background: "#DB5461",
+              background: "#008F5E",
               marginBottom: "12px",
             }}
           />
@@ -104,7 +104,7 @@ export function CareerStoryBankExtras() {
             fontFamily: "Montserrat, sans-serif",
             fontWeight: 400,
             fontSize: "15.5px",
-            color: "rgba(247,251,254,0.78)",
+            color: "#475569",
             lineHeight: 1.78,
             marginBottom: "28px",
             marginTop: 0,
@@ -124,7 +124,7 @@ export function CareerStoryBankExtras() {
                   fontFamily: "Montserrat, sans-serif",
                   fontWeight: 800,
                   fontSize: "24px",
-                  color: "#DB5461",
+                  color: "#00704A",
                   minWidth: "36px",
                   lineHeight: 1.2,
                 }}
@@ -137,7 +137,7 @@ export function CareerStoryBankExtras() {
                     fontFamily: "Montserrat, sans-serif",
                     fontWeight: 700,
                     fontSize: "17px",
-                    color: "#F7FBFE",
+                    color: "#334155",
                     marginBottom: "6px",
                   }}
                 >
@@ -148,7 +148,7 @@ export function CareerStoryBankExtras() {
                     fontFamily: "Montserrat, sans-serif",
                     fontWeight: 400,
                     fontSize: "15px",
-                    color: "rgba(247,251,254,0.72)",
+                    color: "#475569",
                     lineHeight: 1.7,
                   }}
                 >
@@ -162,8 +162,8 @@ export function CareerStoryBankExtras() {
         {/* Limit callout */}
         <div
           style={{
-            background: "rgba(219,84,97,0.08)",
-            border: "1px solid rgba(219,84,97,0.3)",
+            background: "rgba(0,143,94,0.08)",
+            border: "1px solid rgba(0,143,94,0.3)",
             borderRadius: "10px",
             padding: "24px 28px",
             marginBottom: "20px",
@@ -174,7 +174,7 @@ export function CareerStoryBankExtras() {
               fontFamily: "Montserrat, sans-serif",
               fontWeight: 800,
               fontSize: "17px",
-              color: "#F7FBFE",
+              color: "#334155",
               marginBottom: "10px",
             }}
           >
@@ -185,7 +185,7 @@ export function CareerStoryBankExtras() {
               fontFamily: "Montserrat, sans-serif",
               fontWeight: 400,
               fontSize: "15px",
-              color: "rgba(247,251,254,0.78)",
+              color: "#475569",
               lineHeight: 1.75,
               margin: 0,
             }}
@@ -204,7 +204,7 @@ export function CareerStoryBankExtras() {
             fontFamily: "Montserrat, sans-serif",
             fontWeight: 400,
             fontSize: "14px",
-            color: "rgba(247,251,254,0.50)",
+            color: "#596678",
             lineHeight: 1.75,
             margin: 0,
           }}
@@ -224,7 +224,7 @@ export function CareerStoryBankExtras() {
             fontFamily: "Montserrat, sans-serif",
             fontWeight: 700,
             fontSize: "22px",
-            color: "#F7FBFE",
+            color: "#334155",
             marginTop: 0,
             marginBottom: "16px",
             lineHeight: 1.3,
@@ -235,7 +235,7 @@ export function CareerStoryBankExtras() {
               display: "block",
               width: "32px",
               height: "3px",
-              background: "#DB5461",
+              background: "#008F5E",
               marginBottom: "12px",
             }}
           />
@@ -246,7 +246,7 @@ export function CareerStoryBankExtras() {
             fontFamily: "Montserrat, sans-serif",
             fontWeight: 400,
             fontSize: "15.5px",
-            color: "rgba(247,251,254,0.78)",
+            color: "#475569",
             lineHeight: 1.78,
             marginBottom: "20px",
             marginTop: 0,
@@ -259,9 +259,9 @@ export function CareerStoryBankExtras() {
 
         <div
           style={{
-            background: "#12132B",
-            border: "1px solid #2A2C52",
-            borderLeft: "5px solid #DB5461",
+            background: "#0D141E",
+            border: "1px solid #253042",
+            borderLeft: "5px solid #50BB80",
             borderRadius: "12px",
             padding: "28px 30px",
             position: "relative",
@@ -274,7 +274,7 @@ export function CareerStoryBankExtras() {
               fontSize: "11px",
               letterSpacing: "0.14em",
               textTransform: "uppercase",
-              color: "#85E4FD",
+              color: "#50BB80",
               marginBottom: "16px",
             }}
           >
@@ -287,7 +287,7 @@ export function CareerStoryBankExtras() {
               position: "absolute",
               top: "22px",
               right: "22px",
-              background: copied ? "#00B98E" : "#DB5461",
+              background: copied ? "#008F5E" : "#00704A",
               color: "#fff",
               border: "none",
               borderRadius: "8px",
@@ -310,7 +310,7 @@ export function CareerStoryBankExtras() {
               fontFamily: "Montserrat, sans-serif",
               fontSize: "14px",
               lineHeight: 1.65,
-              color: "#D9DCF2",
+              color: "#E9ECF0",
               margin: 0,
             }}
           >

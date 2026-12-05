@@ -18,7 +18,7 @@ export default function PublicLanding() {
   return (
     <div className="dai-landing">
       <style>{`
-        .dai-landing{--navy:#060A57;--coral:#DB5461;--cream:#F5F4ED;--ink:#0D0D0D;--sky:#3273DB;--cyan:#85E4FD;--offwhite:#F7FBFE;--gray:#6B7088;}
+        .dai-landing{--navy:#1C3563;--coral:#50BB80;--cream:#F1F4F8;--ink:#334155;--sky:#00704A;--cyan:#50BB80;--offwhite:#FFFFFF;--gray:#596678;}
         .dai-landing,.dai-landing *{margin:0;padding:0;box-sizing:border-box}
         html{scroll-behavior:smooth}
         .dai-landing{font-family:'Montserrat',sans-serif;font-weight:400;color:var(--ink);background:var(--offwhite);line-height:1.65;font-size:16px}
@@ -55,13 +55,13 @@ export default function PublicLanding() {
         .dai-landing .dai-work h2,.dai-landing .dai-about h2,.dai-landing .dai-writing h2{font-weight:800;font-size:clamp(28px,3.6vw,40px);color:var(--navy);letter-spacing:-.01em;margin-bottom:14px}
         .dai-landing .dai-work .dai-intro{max-width:60ch;color:var(--ink);margin-bottom:52px}
         .dai-landing .dai-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
-        .dai-landing .dai-card{background:var(--offwhite);border:1px solid #E4E3DA;border-radius:10px;padding:34px 30px 30px;display:flex;flex-direction:column}
+        .dai-landing .dai-card{background:var(--offwhite);border:1px solid #D0D7DF;border-radius:10px;padding:34px 30px 30px;display:flex;flex-direction:column}
         .dai-landing .dai-card h3{font-weight:700;font-size:20px;color:var(--navy);margin-bottom:4px}
         .dai-landing .dai-card .dai-domain{font-size:12px;font-weight:600;letter-spacing:.05em;color:var(--gray);margin-bottom:16px}
         .dai-landing .dai-card p{font-size:14.5px;line-height:1.7;color:var(--ink);flex:1}
         .dai-landing .dai-card .dai-cta{margin-top:24px;font-weight:600;font-size:14px;color:var(--sky)}
         .dai-landing .dai-card .dai-cta:hover{text-decoration:underline}
-        .dai-landing .dai-card .dai-tag{display:inline-block;font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--gray);border:1px solid #D8D7CE;border-radius:999px;padding:3px 10px;margin-bottom:14px;align-self:flex-start}
+        .dai-landing .dai-card .dai-tag{display:inline-block;font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--gray);border:1px solid #D0D7DF;border-radius:999px;padding:3px 10px;margin-bottom:14px;align-self:flex-start}
         .dai-landing .dai-about{background:var(--offwhite);padding:96px 0}
         .dai-landing .dai-about-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:start}
         .dai-landing .dai-about p{margin-bottom:18px;max-width:58ch}
@@ -75,8 +75,8 @@ export default function PublicLanding() {
         .dai-landing .dai-writing p{max-width:58ch;opacity:.92;margin-bottom:34px}
         .dai-landing .dai-contact-row{display:flex;gap:18px;flex-wrap:wrap}
         .dai-landing .dai-btn{display:inline-block;font-weight:600;font-size:14px;padding:13px 26px;border-radius:6px;border:1.5px solid var(--cyan);color:var(--cyan)}
-        .dai-landing .dai-btn:hover{background:rgba(133,228,253,.08)}
-        .dai-landing .dai-btn.dai-primary{background:var(--coral);border-color:var(--coral);color:var(--offwhite)}
+        .dai-landing .dai-btn:hover{background:rgba(80,187,128,.14)}
+        .dai-landing .dai-btn.dai-primary{background:var(--coral);border-color:var(--coral);color:#0D141E}
         .dai-landing .dai-btn.dai-primary:hover{filter:brightness(1.06)}
         .dai-landing .dai-footer{background:var(--navy);border-top:1px solid rgba(247,251,254,.14);padding:26px 0;color:var(--offwhite)}
         .dai-landing .dai-foot{display:flex;justify-content:space-between;align-items:center;font-size:12px;letter-spacing:.05em;opacity:.75}
