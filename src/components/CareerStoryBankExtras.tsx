@@ -287,7 +287,7 @@ export function CareerStoryBankExtras() {
               position: "absolute",
               top: "22px",
               right: "22px",
-              background: copied ? "#008F5E" : "#00704A",
+              background: copied ? "#1C3563" : "#00704A",
               color: "#fff",
               border: "none",
               borderRadius: "8px",

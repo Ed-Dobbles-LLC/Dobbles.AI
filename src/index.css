@@ -3,21 +3,22 @@
 @tailwind utilities;
 
 /*
- * Site palette — Hoodie Analytics colours, light scheme, site-wide (public pages, hub, MIP).
- * Read from hoodieanalytics.com's Elementor kit (post-4836.css) on 2026-12-04.
+ * Site palette — The Signal System v2.0 (Dobbles.AI brand standard since 2026-12-04), light scheme,
+ * site-wide (public pages, hub, MIP). The colours match Hoodie Analytics' palette, read from
+ * hoodieanalytics.com's Elementor kit (post-4836.css) on 2026-12-04. Canonical spec: the
+ * dobbles-brand-check skill (references/brand-spec.md). Summary: DOCTRINE.md §5.
  *
- *   page    #F1F4F8      card   #FFFFFF      line  #D0D7DF      well  #E9ECF0
- *   text    #334155      soft   #475569      quiet #596678  (midpoint of Hoodie's #475569 and
- *                                                            #6A7687; AA on both page and card)
- *   green   #008F5E  accent, rules, rings
- *           #00704A  green text, and fills that carry white text (white on #008F5E is only 4.1:1)
- *           #50BB80  logo green; the accent to use on navy
- *   navy    #1C3563  logo lockup; nav bar, hero bands      #274A85  hover / gradient partner
- *   ink     #0D141E  dark blocks
+ *   Mist    #F1F4F8  page     White  #FFFFFF  cards     Line  #D0D7DF      Well  #E9ECF0
+ *   Slate   #334155  text     Slate Mid #475569         Quiet #596678  (AA on both page and card)
+ *   Signal Green #008F5E  accent: fills, rules, rings, display type — light grounds only
+ *   Deep Green   #00704A  green text, and fills that carry white text (white on #008F5E is 4.13:1)
+ *   Logo Green   #50BB80  the accent on navy / ink
+ *   Signal Navy  #1C3563  nav bar, hero bands, headings    Navy Light #274A85  hover / gradient partner
+ *   Ink     #0D141E  dark blocks                          Alert Red  #C52020  errors only
  *
- * Colours only: type stays Montserrat. /mip/ops keeps its own self-contained console palette.
- * The dark Dobbles.AI palette (navy/coral/cream) no longer drives this site; the legacy token
- * names below (dobbles-red, eerie-black, ...) are kept only so existing classes still resolve.
+ * Type is Montserrat. /mip/ops keeps its own self-contained console palette.
+ * The v1 palette (navy #060A57 / coral / cream / teal) is retired; the legacy token names below
+ * (dobbles-red, eerie-black, ...) are kept only so existing classes still resolve.
  */
 
 @layer base {
@@ -104,7 +105,7 @@
   }
 
   ::selection {
-    background: #008F5E;
+    background: #00704A;
     color: #FFFFFF;
   }
 

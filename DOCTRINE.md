@@ -333,90 +333,112 @@ These are defaults, not rigid pipelines. Use judgment. Skip steps that don't app
 
 ## 5. BRAND & DESIGN SYSTEM
 
-Apply to ALL visual output: dashboards, reports, slides, web apps, documents, charts. No exceptions.
+Apply to ALL Dobbles.AI visual output: dashboards, reports, slides, web apps, documents, charts. This is **The Signal System v2.0** (2026-12-04): navy, green and mist. The enforceable spec, the audit script, the logo files and the printed guidelines live in the `dobbles-brand-check` skill; this section is the working summary. If the two disagree, the skill's `references/brand-spec.md` wins.
+
+The earlier palette — coral `#DB5461`, navy `#060A57`, steel blue `#225A8E`, near-black `#1D1D1D`, teal `#00B98E`, sky and cyan — is retired. Do not use it, and do not "restore" it in an artifact that has moved to v2.0.
 
 ### Colors
 
-**Primary Palette**
+**Core**
 | Role | Name | Hex |
 |------|------|-----|
-| Accent / CTA | Coral Red | `#DB5461` |
-| Background Dark | Near Black | `#1D1D1D` |
-| Brand Blue | Steel Blue | `#225A8E` |
-| Deep Navy | Navy | `#060A57` |
+| Primary / authority | Signal Navy | `#1C3563` |
+| Accent — the one thing that matters | Signal Green | `#008F5E` |
+| Background Light | Mist | `#F1F4F8` |
+| Deepest dark | Ink | `#0D141E` |
 
-**Secondary Palette**
+**Supporting**
 | Role | Name | Hex |
 |------|------|-----|
-| Success / Positive | Teal Green | `#00B98E` |
-| Highlight | Sky Blue | `#85E4FD` |
-| Interactive | Bright Blue | `#3273DB` |
-| Background Light | Off White | `#F7FBFE` |
+| Green that carries words | Deep Green | `#00704A` |
+| Green on navy / ink | Logo Green | `#50BB80` |
+| Second data series, hover on navy | Navy Light | `#274A85` |
+| Body text | Slate | `#334155` |
 
-**Gradients**
+**Functional neutrals**
+| Role | Name | Hex |
+|------|------|-----|
+| Cards, type on dark | White | `#FFFFFF` |
+| Secondary text | Slate Mid | `#475569` |
+| Captions, fine print (the one muted gray) | Quiet | `#596678` |
+| Borders, rules | Line | `#D0D7DF` |
+| Inset panels, alternate rows | Well | `#E9ECF0` |
+| Errors and negative states only | Alert Red | `#C52020` |
+
+**Gradient**
 ```
-Primary:   #225A8E → #060A57 → #8E083F → #DB5461
-Secondary: #324EAB → #3288F5 → #ECF7FF → #9E1047
+One only: #008F5E → #1C3563 (on navy: #50BB80 → #008F5E). A thin rule, used once.
 ```
 
 **Usage Rules**
-- Dark mode default. Primary backgrounds use `#1D1D1D` or `#060A57`.
-- Coral red (`#DB5461`) for primary CTAs, alerts, key metrics that demand attention.
-- Teal (`#00B98E`) for positive trends, success states, growth indicators.
-- Off white (`#F7FBFE`) for body text on dark backgrounds. Never pure `#FFFFFF`.
+- Light is the default. Mist page, white cards, Signal Navy for nav bars, covers, hero and section bands. Dark is a surface, not a mode — there is no dark theme.
+- 60 / 30 / 10: navy ~60%, neutrals ~30%, green ≤10%. Green marks ONE thing per view — a peak figure, the primary CTA, the `.AI`. Never a panel, a column or a band.
+- Which green: Signal Green (`#008F5E`) for fills, rules, bars and display-size type on light. Deep Green (`#00704A`) wherever green carries body-size words or has white text on it. Logo Green (`#50BB80`) for anything green on navy or ink. Never Logo Green on white (2.4:1); never Signal or Deep Green on navy (under 3:1).
+- Status is a mark, not a color: ✓ or a word in green for good, ✕ or a word in Alert Red for bad, Quiet gray for pending. No amber, no traffic-light blocks.
+- Body text is Slate on white or mist. White (`#FFFFFF`) for text on navy.
 - Never use generic Bootstrap or Material blue. Use the palette above.
 
 ### Typography
 | Use | Font | Weight |
 |-----|------|--------|
+| Display / covers | Montserrat | ExtraBold (800) |
 | Headings / Labels | Montserrat | Bold (700) |
+| Subheads / key figures | Montserrat | SemiBold (600) |
 | Body / Data | Montserrat | Regular (400) |
 | Fallback stack | `'Montserrat', 'Segoe UI', sans-serif` | — |
 
-Headings: tracked slightly wide (letter-spacing: 0.05em). No serif fonts. No decorative fonts. Data values right-aligned. All-caps acceptable for section headers and KPI labels.
+Montserrat is the entire type system. Headings in Signal Navy with tight tracking. All-caps section labels and KPI labels tracked wide (letter-spacing: 0.05em or more). No serif fonts. No decorative fonts. Data values right-aligned.
 
 ### Layout & Spacing
 - Dense but not cluttered — executive analytics, pack value, eliminate decoration
 - Card-based layouts for dashboards
 - 16px / 24px / 32px spacing grid
-- Dark cards on dark background: `#1D1D1D` cards on `#0D0D0D` or `#060A57` base
+- White cards on a Mist base, 1px `#D0D7DF` border; `#E9ECF0` for inset wells
 - `border-radius: 8px` for cards, `4px` for inputs/buttons
 
 ### Charts & Data Visualization
-- Background: Dark (`#1D1D1D` or `#060A57`)
-- Grid lines: `rgba(255,255,255,0.08)`
-- Primary series: `#00B98E` or `#85E4FD`
-- Secondary series: `#DB5461` or `#3273DB`
-- Axis labels: `#F7FBFE` at 80% opacity
-- Tooltips: `#1D1D1D` background, `#F7FBFE` text, `#DB5461` accent border
+- Background: White or Mist (Signal Navy for a single hero chart)
+- Grid lines: `#D0D7DF`
+- The series that matters: `#008F5E` on light, `#50BB80` on navy
+- Other series, in order: `#1C3563`, `#274A85`, `#475569`
+- Axis labels: `#596678`
+- Tooltips: White background, `#334155` text, `#D0D7DF` border
+- Negative values use `#C52020` only when the chart is about good vs bad
 - No 3D charts. No pie charts unless the audience demands it. Prefer bar, line, scatter.
 
 ### Components
-**Buttons:** Primary `#DB5461` bg / `#F7FBFE` text. Secondary transparent / `#DB5461` border. Hover 10% lighter, 200ms transition.
+**Buttons:** Primary `#00704A` bg / White text. Secondary transparent / `#1C3563` border and text. Hover slightly darker, 200ms transition.
 
-**Tables:** Header `#225A8E` or `#060A57` bg. Alternating rows `#1D1D1D` / `rgba(255,255,255,0.03)`. Borders `rgba(255,255,255,0.1)`.
+**Tables:** Header `#1C3563` bg, White bold text. Alternating rows White / `#F1F4F8`. Borders `#D0D7DF`.
 
-**KPI Cards:** `#1D1D1D` bg. Metric 32–48px Bold `#F7FBFE` or `#00B98E`. Label 12px all-caps `#85E4FD`. Trend `#00B98E` positive / `#DB5461` negative.
+**KPI Cards:** White card on Mist. Metric 32–48px Bold `#1C3563`. Label 12px all-caps `#596678`. Trend: ✓ or ▲ in `#00704A` for positive, `#C52020` for negative.
 
 ### Branding
-- Wordmark: "Dobbles.AI" — Montserrat Bold, `#F7FBFE`, `.AI` in `#DB5461`
+- Logo: four ascending bars — three Signal Navy, the tallest Signal Green — plus the wordmark "Dobbles" in navy and ".AI" in green. On navy: lightened bars, Logo Green peak and ".AI", white "Dobbles". Use the supplied files (`dobbles-brand-check/assets/logo/`); never redraw the mark.
+- Text wordmark where no logo file fits: "Dobbles.AI" — Montserrat Bold, `#1C3563` with `.AI` in `#008F5E` on light; White with `.AI` in `#50BB80` on navy.
 - Do NOT use Overproof logos or wordmarks
 - Brand voice: Direct, executive, data-driven. No fluff.
 
 ### CSS Quick-Start
 ```css
 :root {
-  --color-bg:     #1D1D1D;
-  --color-navy:   #060A57;
-  --color-blue:   #225A8E;
-  --color-red:    #DB5461;
-  --color-teal:   #00B98E;
-  --color-sky:    #85E4FD;
-  --color-bright: #3273DB;
-  --color-text:   #F7FBFE;
-  --font-main:    'Montserrat', 'Segoe UI', sans-serif;
-  --radius-card:  8px;
-  --radius-btn:   4px;
+  --color-bg:        #F1F4F8;
+  --color-card:      #FFFFFF;
+  --color-navy:      #1C3563;
+  --color-navy-2:    #274A85;
+  --color-green:     #008F5E;  /* fills, rules, display type on light */
+  --color-green-ink: #00704A;  /* green text; fills under white text */
+  --color-green-dk:  #50BB80;  /* green on navy / ink */
+  --color-ink:       #0D141E;
+  --color-text:      #334155;
+  --color-text-2:    #475569;
+  --color-quiet:     #596678;
+  --color-line:      #D0D7DF;
+  --color-well:      #E9ECF0;
+  --color-alert:     #C52020;
+  --font-main:       'Montserrat', 'Segoe UI', sans-serif;
+  --radius-card:     8px;
+  --radius-btn:      4px;
 }
 body {
   background: var(--color-bg);
@@ -501,7 +523,7 @@ Migration completed 2026-04-24: 88 existing mapping files uploaded to S3, `gemin
 ---
 
 ## VERSION
-Last updated: 2026-04-24
+Last updated: 2026-12-04 (§5 Brand: Signal System v2.0 — navy / green / mist)
 
 ### Changelog since 2026-02-24
 - **Added:** Section 1 "Minimize Ed's Copy-Paste" first-class principle.
