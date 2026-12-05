@@ -97,11 +97,11 @@ const launchButtons: LaunchButton[] = [
 const baseClasses =
   "min-h-[80px] h-auto p-3 flex flex-col items-center justify-center gap-2 border-0 rounded-md transition-all duration-200 hover:scale-[1.02] [&_svg]:size-5";
 
-// Hoodie palette (see the header of index.css).
+// Signal System v2.0 palette (see the header of index.css).
 // Primary rows: navy = Dobbles.AI, green = Hoodie, slate = personal.
 const identityClasses: Record<Identity, string> = {
   dobbles: "bg-[#1C3563] hover:bg-[#274A85] text-white",
-  hoodie: "bg-[#00704A] hover:bg-[#008F5E] text-white",
+  hoodie: "bg-[#00704A] hover:brightness-110 text-white",
   personal: "bg-[#334155] hover:bg-[#475569] text-white",
 };
 

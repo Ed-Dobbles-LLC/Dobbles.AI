@@ -142,7 +142,7 @@ The four files below exist because they're heavy, specific reference material th
 
 Visual design system. Colors, typography, layout, components, chart styling. About 120 lines.
 
-> **Why it's separate:** Brand only matters when I'm producing visual output — dashboards, slides, reports, web UIs. For the 80% of sessions that are email drafts, SQL, research, or code review, brand is irrelevant. Loading it every session would be waste. The critical design decision was adding a **client-deliverable carve-out**: my default is dark mode, but when I'm building for a client whose brand doesn't match, dark mode would fight me. The rule says "Dobbles default is dark; client work matches the client." Carve-outs like this are where doctrines either work or become cargo cult.
+> **Why it's separate:** Brand only matters when I'm producing visual output — dashboards, slides, reports, web UIs. For the 80% of sessions that are email drafts, SQL, research, or code review, brand is irrelevant. Loading it every session would be waste. The critical design decision was adding a **client-deliverable carve-out**: my default is my own palette, but when I'm building for a client whose brand doesn't match, my palette would fight me. The rule says "Dobbles work wears the Dobbles palette; client work matches the client." Carve-outs like this are where doctrines either work or become cargo cult.
 
 ## STACK.md
 

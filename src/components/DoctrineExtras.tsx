@@ -19,7 +19,7 @@ const FILES: FileCard[] = [
   },
   {
     badge: "BRAND",
-    badgeColor: "#008F5E",
+    badgeColor: "#0D141E",
     badgeTextColor: "#FFFFFF",
     filename: "BRAND_ANNOTATED.md",
     description:

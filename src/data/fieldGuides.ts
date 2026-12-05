@@ -33,7 +33,7 @@ header.hero{padding:72px 0 36px;border-bottom:1px solid #D0D7DF;}
 .promptcard .label{font-weight:800;letter-spacing:.14em;text-transform:uppercase;font-size:12px;color:var(--cyan);margin-bottom:14px;}
 .promptcard pre{white-space:pre-wrap;word-wrap:break-word;font-family:'Montserrat',sans-serif;font-size:14.5px;line-height:1.6;color:var(--offwhite);margin:0;}
 .copybtn{position:absolute;top:22px;right:22px;background:var(--coral);color:#fff;border:none;border-radius:8px;font-family:'Montserrat',sans-serif;font-weight:700;font-size:13px;padding:9px 16px;cursor:pointer;}
-.copybtn.done{background:#008F5E;}
+.copybtn.done{background:#1C3563;}
 .step{display:flex;gap:18px;margin:20px 0;align-items:flex-start;}
 .stepnum{font-weight:800;font-size:22px;color:var(--coral);min-width:32px;}
 .limit{background:rgba(0,143,94,.07);border:1px solid rgba(0,143,94,.28);border-radius:12px;padding:22px 26px;margin:24px 0;}
