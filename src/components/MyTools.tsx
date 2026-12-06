@@ -2,6 +2,7 @@ import { Link } from "react-router-dom";
 import { Card } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import {
+  Mail,
   Briefcase,
   BarChart3,
   Wine,
@@ -19,6 +20,13 @@ interface Tool {
 }
 
 const tools: Tool[] = [
+  {
+    name: "One Inbox",
+    description: "Dobbles.AI, me.com and Hoodie mail on one screen",
+    url: "https://claude.ai/artifact/Xd4Tq1wavDTfSfYS3z9jiE",
+    icon: <Mail size={22} />,
+    status: "live",
+  },
   {
     name: "Job Hunt",
     description: "Job search tracking & pipeline",
