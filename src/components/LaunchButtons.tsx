@@ -62,9 +62,11 @@ const launchButtons: LaunchButton[] = [
   { name: "Hoodie Website",     url: "https://hoodieanalytics.com",                       icon: <Globe size={20} />,            tier: "primary", identity: "hoodie" },
 
   // Zone A row 3 — Personal / general
-  // NOTE: all three Claude buttons point at claude.ai. Claude has no per-account URL; the account
+  // NOTE: all five Claude buttons point at claude.ai. Claude has no per-account URL; the account
   // is whichever one the browser is signed into (switch via the account menu, bottom-left).
   { name: "Claude Ultra",       url: "https://claude.ai",                                 icon: <Bot size={20} />,              tier: "primary", identity: "personal" },
+  { name: "Claude Ed2",         url: "https://claude.ai",                                 icon: <Bot size={20} />,              tier: "primary", identity: "personal" },
+  { name: "Claude Ed Ultra",    url: "https://claude.ai",                                 icon: <Bot size={20} />,              tier: "primary", identity: "personal" },
   { name: "ChatGPT",            url: "https://chat.openai.com",                           icon: <MessageSquare size={20} />,    tier: "primary", identity: "personal" },
   { name: "LinkedIn",           url: "https://www.linkedin.com/in/ed-dobbles/",           icon: <Linkedin size={20} />,         tier: "primary", identity: "personal" },
 
@@ -108,7 +110,7 @@ const identityClasses: Record<Identity, string> = {
 const primaryRows: { identity: Identity; cols: string }[] = [
   { identity: "dobbles", cols: "grid-cols-5" },
   { identity: "hoodie", cols: "grid-cols-5" },
-  { identity: "personal", cols: "grid-cols-3" },
+  { identity: "personal", cols: "grid-cols-5" },
 ];
 
 const tileClasses = "text-[#334155] border border-[#D0D7DF] hover:border-[#008F5E]";
