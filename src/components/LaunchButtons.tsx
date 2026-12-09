@@ -62,11 +62,14 @@ const launchButtons: LaunchButton[] = [
   { name: "Hoodie Website",     url: "https://hoodieanalytics.com",                       icon: <Globe size={20} />,            tier: "primary", identity: "hoodie" },
 
   // Zone A row 3 — Personal / general
-  // NOTE: all five Claude buttons point at claude.ai. Claude has no per-account URL; the account
-  // is whichever one the browser is signed into (switch via the account menu, bottom-left).
-  { name: "Claude Ultra",       url: "https://claude.ai",                                 icon: <Bot size={20} />,              tier: "primary", identity: "personal" },
-  { name: "Claude Ed2",         url: "https://claude.ai",                                 icon: <Bot size={20} />,              tier: "primary", identity: "personal" },
-  { name: "Claude Ed Ultra",    url: "https://claude.ai",                                 icon: <Bot size={20} />,              tier: "primary", identity: "personal" },
+  // Claude Ed / Ed Ultra / Ed2 use the edclaude:// protocol, handled on Ed's PC by
+  // tools/edclaude-launcher (launch.ps1). Each opens claude.ai in its own Chrome profile
+  // (Claude-Ed, Claude-EdUltra, Claude-Ed2), so each stays signed into its own account.
+  // Without the launcher installed these buttons do nothing. The Team Dobbles and Hoodie
+  // buttons still open plain claude.ai in the current browser session.
+  { name: "Claude Ed",          url: "edclaude://ed",                                     icon: <Bot size={20} />,              tier: "primary", identity: "personal" },
+  { name: "Claude Ed Ultra",    url: "edclaude://edultra",                                icon: <Bot size={20} />,              tier: "primary", identity: "personal" },
+  { name: "Claude Ed2",         url: "edclaude://ed2",                                    icon: <Bot size={20} />,              tier: "primary", identity: "personal" },
   { name: "ChatGPT",            url: "https://chat.openai.com",                           icon: <MessageSquare size={20} />,    tier: "primary", identity: "personal" },
   { name: "LinkedIn",           url: "https://www.linkedin.com/in/ed-dobbles/",           icon: <Linkedin size={20} />,         tier: "primary", identity: "personal" },
 
@@ -151,7 +154,12 @@ const renderButton = (button: LaunchButton) => {
       data-identity={button.identity ?? ""}
       variant="default"
       className={`${baseClasses} ${tone.button}`}
-      onClick={() => window.open(button.url, "_blank")}
+      onClick={() =>
+        // Custom protocols (edclaude://) go through the OS handler; a new tab would stay blank.
+        button.url.startsWith("http")
+          ? window.open(button.url, "_blank")
+          : (window.location.href = button.url)
+      }
     >
       <span className={tone.icon}>{button.icon}</span>
       <span className={labelClasses}>{button.name}</span>
